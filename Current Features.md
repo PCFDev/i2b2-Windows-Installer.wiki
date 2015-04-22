@@ -1,5 +1,3 @@
-##Current Features ##
-
 1. Install Prereqs
   * Java
   * Ant
